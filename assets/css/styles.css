@@ -1,0 +1,272 @@
+/* ========================================
+   Custom Styles for Resume Website
+   Combined Version: “ตามใจตัวเอง” + “ตามเกณฑ์”
+   No JavaScript — Pure HTML, CSS, Bootstrap
+   ======================================== */
+
+/*=============== GLOBAL VARIABLES ===============*/
+:root {
+  --primary-color: #0d6efd;
+  --text-dark: #212529;
+  --text-muted: #6c757d;
+  --bg-light: #f8f9fa;
+  --border-color: #dee2e6;
+}
+
+/*=============== GLOBAL BODY STYLES ===============*/
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-dark);
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*=============== NAVBAR (CSS-ONLY / NO JS) ===============*/
+.navbar-custom {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Brand */
+.navbar-brand {
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  letter-spacing: 0.5px;
+}
+
+/* Hide checkbox */
+#nav-toggle {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+}
+
+/* Hamburger icon */
+.nav-toggle-label {
+  width: 32px;
+  height: 24px;
+  cursor: pointer;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nav-toggle-label span {
+  display: block;
+  height: 3px;
+  background: var(--text-dark);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger animation (X transition) */
+#nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+#nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+  opacity: 0;
+}
+#nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Mobile menu hidden by default */
+.nav-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--bg-light);
+  border-top: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  flex-direction: column;
+  padding: 1rem;
+  z-index: 1000;
+}
+
+/* Show menu on toggle */
+#nav-toggle:checked ~ .nav-menu {
+  display: flex;
+}
+
+.nav-menu .nav-link {
+  padding: 0.75rem 1rem;
+  color: var(--text-dark);
+  text-decoration: none;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s ease;
+}
+
+.nav-menu .nav-link:hover {
+  background-color: rgba(13, 110, 253, 0.1);
+  color: var(--primary-color);
+}
+
+/* Desktop nav */
+@media (min-width: 768px) {
+  .nav-toggle-label {
+    display: none;
+  }
+  .nav-menu {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    gap: 1rem;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+  .nav-menu .nav-link {
+    padding: 0.5rem 1rem;
+  }
+}
+
+/*=============== PROFILE IMAGE ===============*/
+.avatar-lg {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+  transition: transform 0.3s ease;
+  margin-bottom: 1rem;
+}
+.avatar-lg:hover {
+  transform: scale(1.05);
+}
+
+
+/*=============== SECTIONS ===============*/
+section {
+  scroll-margin-top: 80px;
+}
+section h2 {
+  color: var(--text-dark);
+  border-bottom: 3px solid var(--primary-color);
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+/*=============== CARD COMPONENTS ===============*/
+.card {
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card-body {
+  background-color: #fff;
+}
+
+/*=============== SKILLS (BADGES) ===============*/
+.badge {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+}
+
+/*=============== CONTACT LIST ===============*/
+.contact-list {
+  font-size: 1.1rem;
+  line-height: 2;
+  padding-left: 1.5rem;
+}
+.contact-list li {
+  margin-bottom: 1rem;
+}
+.contact-list strong {
+  color: var(--text-dark);
+  display: inline-block;
+  min-width: 100px;
+}
+
+/* Email styling with @ image */
+.email-display {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: monospace;
+  font-size: 1rem;
+}
+.at-symbol {
+  height: 0.9em;
+  vertical-align: baseline;
+  margin: 0 1px;
+}
+
+/*=============== HORIZONTAL RULES ===============*/
+hr {
+  border: 0;
+  border-top: 2px solid var(--border-color);
+  opacity: 0.3;
+}
+
+/*=============== FOOTER ===============*/
+footer {
+  border-top: 3px solid var(--primary-color);
+}
+footer a {
+  color: #fff;
+}
+footer a:hover {
+  text-decoration: underline !important;
+}
+
+/*=============== TEXT UTILITIES ===============*/
+.text-primary {
+  color: var(--primary-color) !important;
+}
+a {
+  color: var(--primary-color);
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: #0a58ca;
+}
+
+/*=============== RESPONSIVE TYPOGRAPHY ===============*/
+@media (max-width: 767px) {
+  .display-5 {
+    font-size: 2rem;
+  }
+  .lead {
+    font-size: 1.1rem;
+  }
+  section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/*=============== UTILITY CLASSES ===============*/
+.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+}
+.bg-light {
+  background-color: var(--bg-light) !important;
+}
+
+/*=============== SECTION PADDING FIX ===============*/
+.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+/*=============== EXTRA VISUAL POLISH (FROM “ตามใจตัวเอง”) ===============*/
+.card-title {
+  color: var(--primary-color);
+}
+.card:hover .card-title {
+  color: #0a58ca;
+}
+.lead {
+  color: var(--text-muted);
+}

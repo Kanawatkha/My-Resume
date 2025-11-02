@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--==================== META ====================-->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Professional resume of MR. KANAWAT KHAMTHO — Computer Engineering and Artificial Intelligence (PIM). No JavaScript, HTML + CSS + Bootstrap only." />
+  <title>MR. KANAWAT KHAMTHO — Resume</title>
+
+  <!--==================== FAVICON ====================-->
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+
+  <!--==================== BOOTSTRAP (CSS ONLY) ====================-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!--==================== CUSTOM STYLES ====================-->
+  <!-- NOTE: Keep this path exactly as your folder structure -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!--==================== WRAPPER ====================-->
+  <div id="top"></div>
+
+  <!--==================== NAVBAR (CSS-ONLY / NO JS) ====================-->
+  <!-- Uses checkbox-hack from "ตามเกณฑ์" + can be styled by your custom CSS -->
+  <header class="navbar-custom bg-light border-bottom sticky-top">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center py-3">
+        <div class="navbar-brand fw-bold">Kanawat Khamtho</div>
+
+        <!-- Hidden Checkbox (toggle on mobile) -->
+        <input type="checkbox" id="nav-toggle" />
+
+        <!-- Hamburger Icon -->
+        <label for="nav-toggle" class="nav-toggle-label d-md-none" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <!-- Menu Links (Anchor → Section IDs) -->
+        <nav class="nav-menu">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#employment">Employment</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#certifications">Licenses &amp; Certifications</a>
+          <a class="nav-link" href="#military">Military</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!--==================== ABOUT / HERO ====================-->
+  <!-- Layout & visual tone follow the “ตามใจตัวเอง” style; structure & content follow rubric -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <!-- Profile Image (must be circular) -->
+        <div class="col-12 col-md-4 text-center">
+          <!-- Keep the exact path/filename from your VS Code folder: assets/img/perfil.jpg -->
+          <img src="assets/img/perfil.jpg" alt="Profile photo of MR. KANAWAT KHAMTHO" class="img-fluid rounded-circle avatar-lg" />
+        </div>
+
+        <div class="col-12 col-md-8">
+          <!-- Name in <h1> -->
+          <h1 class="display-5 fw-bold mb-2">MR. KANAWAT KHAMTHO</h1>
+
+          <!-- Major in <em> (required by rubric) -->
+          <p class="lead mb-2"><em>Computer Engineering and Artificial Intelligence</em></p>
+
+          <!-- Faculty + Institute with a link to PIM (rubric requires a link to pim.ac.th) -->
+          <p class="text-muted mb-3">
+            Faculty of Engineering and Technology,
+            <a href="http://pim.ac.th" class="text-decoration-none" target="_blank" rel="noopener noreferrer">Panyapiwat Institute of Management (PIM)</a>
+          </p>
+
+          <!-- Career Objective (copy-exact from PDF A4) -->
+          <p class="mb-3">
+            To apply my education in Computer Engineering and Artificial Intelligence through an internship as a Developer, gaining hands-on experience to build a strong foundation toward becoming a Senior Software Engineer.
+          </p>
+
+          <!-- Download Resume PDF (keep as in “ตามใจตัวเอง”) -->
+          <a href="assets/pdf/MR.KANAWAT_KHAMTHO_CAI67.pdf" download class="text-decoration-none">Download Resume PDF</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== EDUCATION ====================-->
+  <section id="education" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Education</h2>
+
+      <div class="row g-4">
+        <!-- Bachelor -->
+        <div class="col-12">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Bachelor of Engineering in Computer Engineering and Artificial Intelligence</h3>
+              <p class="text-muted mb-2">Panyapiwat Institute of Management (PIM) &nbsp;|&nbsp; 2024 – Present</p>
+              <p class="card-text mb-0"><strong>GPA:</strong> 4.00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- High School -->
+        <div class="col-12">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Senior High School in Science–Mathematics</h3>
+              <p class="text-muted mb-2">Khunhanwittayasan School &nbsp;|&nbsp; 2021 – 2023</p>
+              <p class="card-text mb-0"><strong>GPA:</strong> 3.53</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== EMPLOYMENT HISTORY ====================-->
+  <section id="employment" class="py-5">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Employment History</h2>
+
+      <div class="card">
+        <div class="card-body">
+          <h3 class="card-title h5 fw-bold">Trainee</h3>
+          <p class="text-muted mb-3">CP All Public Co., Ltd. (7-Eleven) &nbsp;|&nbsp; March 2025 – May 2025 &nbsp;|&nbsp; Pak Kret, Nonthaburi</p>
+
+          <!-- EXACT 3 bullets from the PDF A4 -->
+          <ul class="mb-0">
+            <li>Organized beverage shelves and maintained store cleanliness.</li>
+            <li>Assisted customers at the counter, improving communication skills.</li>
+            <li>Checked and received daily stock, ensuring accuracy and attention to detail.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== PROJECTS ====================-->
+  <section id="projects" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Projects</h2>
+
+      <div class="row g-4">
+        <!-- Store Management System -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Store Management System</h3>
+              <p class="text-muted mb-2">Java OOP &nbsp;|&nbsp; Aug 2025</p>
+              <ul class="card-text mb-0">
+                <li>Developed a point-of-sale system using Java and object-oriented principles.</li>
+                <li>Implemented features for managing products, inventory, and sales.</li>
+                <li>Designed a user-friendly interface for cashier operations.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cube Shooting Robot -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5 fw-bold">Cube Shooting Robot</h3>
+              <p class="text-muted mb-2">Arduino IDE &nbsp;|&nbsp; Nov 2024</p>
+              <ul class="card-text mb-0">
+                <li>Designed and built an autonomous robot for cube shooting competition.</li>
+                <li>Improved accuracy through sensor calibration and movement optimization.</li>
+                <li>Achieved high performance in competitive challenges.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== SKILLS ====================-->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Skills</h2>
+
+      <div class="row g-4">
+        <!-- Technical Skills -->
+        <div class="col-12 col-md-6">
+          <h3 class="h6 fw-bold mb-3">Technical Skills</h3>
+          <div class="d-flex flex-wrap">
+            <span class="badge bg-secondary me-2 mb-2">Java</span>
+            <span class="badge bg-secondary me-2 mb-2">C/C++</span>
+            <span class="badge bg-secondary me-2 mb-2">HTML</span>
+            <span class="badge bg-secondary me-2 mb-2">CSS</span>
+            <span class="badge bg-secondary me-2 mb-2">SQL</span>
+          </div>
+        </div>
+
+        <!-- Computer Skills -->
+        <div class="col-12 col-md-6">
+          <h3 class="h6 fw-bold mb-3">Computer Skills</h3>
+          <div class="d-flex flex-wrap">
+            <span class="badge bg-secondary me-2 mb-2">VS Code</span>
+            <span class="badge bg-secondary me-2 mb-2">NetBeans</span>
+            <span class="badge bg-secondary me-2 mb-2">Arduino IDE</span>
+            <span class="badge bg-secondary me-2 mb-2">GitHub</span>
+            <span class="badge bg-secondary me-2 mb-2">Collaborative Coding</span>
+          </div>
+        </div>
+
+        <!-- Foreign Language -->
+        <div class="col-12 col-md-6">
+          <h3 class="h6 fw-bold mb-3">Foreign Language</h3>
+          <div class="d-flex flex-wrap">
+            <span class="badge bg-secondary me-2 mb-2">English (CEFR A2 - Basic L/S/R/W)</span>
+            <span class="badge bg-secondary me-2 mb-2">Thai (Native)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== LICENSES & CERTIFICATIONS ====================-->
+  <!-- Includes “View” links (dummy filenames) as requested -->
+  <section id="certifications" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Licenses &amp; Certifications</h2>
+
+      <div class="row g-4">
+        <!-- Super AI Engineer Season 5 -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h6 fw-bold">Super AI Engineer Season 5</h3>
+              <p class="text-muted mb-1">Passed Foundation AI (Theory)</p>
+              <p class="mb-2"><small>Artificial Intelligence Association of Thailand (2 Mar, 2025)</small></p>
+              <a href="assets/pdf/super-ai-engineer-s5.pdf" target="_blank" rel="noopener noreferrer" class="text-decoration-none">View</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agoda Tech Camp Day -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h6 fw-bold">Agoda Tech Camp Day</h3>
+              <p class="text-muted mb-1">AI Training</p>
+              <p class="mb-2"><small>Agoda (27 Nov, 2024)</small></p>
+              <a href="assets/pdf/agoda-tech-camp-day-2024.pdf" target="_blank" rel="noopener noreferrer" class="text-decoration-none">View</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- UBON Robot Games -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h6 fw-bold">UBON Robot Games</h3>
+              <p class="text-muted mb-1">1st Prize Winner</p>
+              <p class="mb-2"><small>Innovative Experiment Co., Ltd. (28 Apr, 2024)</small></p>
+              <a href="assets/pdf/ubon-robot-games-2024.pdf" target="_blank" rel="noopener noreferrer" class="text-decoration-none">View</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maker Robotic Charity -->
+        <div class="col-12 col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h6 fw-bold">Maker Robotic Charity</h3>
+              <p class="text-muted mb-1">1st Runner-Up</p>
+              <p class="mb-2"><small>Maker Robotic Co., Ltd. (1–3 Dec, 2023)</small></p>
+              <a href="assets/pdf/maker-robotic-charity-2023.pdf" target="_blank" rel="noopener noreferrer" class="text-decoration-none">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== MILITARY SERVICE ====================-->
+  <section id="military" class="py-5">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Military Service</h2>
+      <div class="card">
+        <div class="card-body">
+          <h3 class="card-title h6 fw-bold">Reserve Officer Training Corps (R.O.T.C.)</h3>
+          <p class="card-text mb-0">Completed R.O.T.C. Course &nbsp;|&nbsp; 2021 – 2023</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="my-5" />
+
+  <!--==================== CONTACT (ORDERED LIST + SAFE EMAIL) ====================-->
+  <!-- Must use <ol>, image for '@', and fake phone/address per rubric -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-4">Contact</h2>
+
+      <ol class="contact-list">
+        <li class="mb-3">
+          <strong>Email:</strong>
+          <span class="email-display">
+            6752300844
+            <!-- Place the @-image in assets/img/at.png -->
+            <img src="assets/img/at.png" alt="@" class="at-symbol" />
+            stu.pim.ac.th
+          </span>
+        </li>
+        <li class="mb-3">
+          <strong>Phone:</strong> 099-999-9999
+        </li>
+        <li class="mb-3">
+          <strong>Address:</strong> Bangkok, Thailand
+        </li>
+        <li class="mb-3">
+          <strong>GitHub:</strong>
+          <a href="https://github.com/Kanawatkha" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+            https://github.com/Kanawatkha
+          </a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!--==================== FOOTER ====================-->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p class="mb-0">
+        &copy; 2025 • MR. KANAWAT KHAMTHO •
+        <a href="#top" class="text-white text-decoration-none">Back to top</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
